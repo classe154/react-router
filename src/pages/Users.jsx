@@ -11,6 +11,7 @@ function Users() {
       <h1 className="mb-4">Profilo Utente</h1>
       <div className="card" style={{ maxWidth: "400px" }}>
         <div className="card-body">
+          <img src="/imgs/sadcat.webp" className="card-img-top" alt="" />
           <h5 className="card-title">Utente #{userId}</h5>
           <p className="card-text text-muted">
             Questo componente ha ricevuto il parametro{" "}

@@ -5,6 +5,7 @@ function Contacts() {
       <p className="text-muted mb-3">
         Qui trovi le informazioni di contatto dell'azienda.
       </p>
+      <img src="/imgs/sadcat.webp" className="img-fluid" alt="" />
       <ul className="list-group list-group-flush">
         <li className="list-group-item">
           <strong>Email:</strong> info@example.com
